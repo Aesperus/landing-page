@@ -5,30 +5,38 @@
     <head>
         <meta charset="UTF-8">
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
+        <link rel="stylesheet" href="./styles/index.css">
         <title>Aesperus' Landing Page</title>
     </head>
 
     <body>
-        <header>            
-            <nav>
-                <p>Aesperus Designs</p>
-                <ul>
-                    <li>Products</li>
-                    <li>Contact</li>
-                    <li>About</li>
-                </ul>
-            </nav>
+        <div class="header-container">
+            <header>
+                <nav>
+                    <div class="nav-container">
+                        <p class="hero-logo basis">Aesperus Designs</p>
+                        <ul class="basis secondary-text">
+                            <li><a href="#">Products</a></li>
+                            <li><a href="#">Contact</a></li>
+                            <li><a href="#">About</a></li>
+                        </ul>
+                    </div>
+                </nav>
             
-            <section>
-                <h1>From a Dream Idea to a Real Product</h1>
-                <p>You have an idea for an application or a web page but you don't
-                    know where to start? We can help you with that!
-                </p>
-                <button>Contact Us!</button>
-                <img src="" alt="">
-            </section>
-        </header>
+                <section>
+                    <div class="main-header-container">
+                        <div class="main-header-info basis">
+                            <h1>From a Dream Idea to a Real Product</h1>
+                            <p class="secondary-text">You have an idea for an application or a web page but you don't
+                                know where to start? We can help you with that!
+                            </p>
+                            <button class="button secondary-text">Contact Us!</button>
+                        </div>
+                        <img class="basis" src="./images/header-main-image.jpg" alt="A computer screen showing lines of code." width="600px" height="300px">
+                    </div>
+                </section>
+            </header>
+        </div>
     </body>
 
 </html>

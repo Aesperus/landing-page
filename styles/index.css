@@ -1,0 +1,97 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* DOCUMENT FONT */
+body {
+    font-family: Roboto, sans-serif;
+}
+
+/* SECONDARY TEXT STYLE */
+.secondary-text {
+    font-size: 18px;
+    color: #e5e7eb;
+}
+
+/* HEADER CONTAINER GENERAL */
+.header-container {
+    background-color: #1f2937;
+    padding: 24px 48px;
+}
+
+/* HEADER LOGO */
+.hero-logo {
+    font-size: 24px;
+    color: #f9faf8;
+}
+
+/* HEADER NAVIGATION BAR SECTION */
+/* general */
+.nav-container {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 48px;
+}
+/* navigation links list */
+.nav-container ul {
+    display: flex;
+    list-style: none;
+    gap: 15px;
+    align-items: center;
+    justify-content: flex-end;
+}
+/* navigation links */
+.nav-container a {
+    text-decoration: none;
+    color: #e5e7eb;
+}
+.nav-container a:hover {
+    text-decoration: underline;
+}
+
+/* MAIN HEADER GENERAL */
+.main-header-container {
+    display: flex;
+    justify-content: space-between;
+}
+/* Unified flex basis for all items in the header container */
+.basis {
+    flex-basis: 500px; 
+}
+
+/* MAIN HEADER IMAGE */
+.main-header-container img {
+    border: 3px solid #e5e7eb;
+    flex: none;
+}
+
+/* MAIN HEADER INFO SECTION */
+/* general */
+.main-header-info {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+/* heading */
+.main-header-info h1 {
+    font-size: 48px;
+    color: #f9faf8;
+    font-weight: 900;
+}
+
+/* button */
+.button {
+    padding: 10px;
+    max-width: 150px;
+    background-color: #3882f6;
+    border-radius: 10px;
+}
+.button:hover {
+    cursor: pointer;
+}
