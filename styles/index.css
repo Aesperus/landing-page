@@ -95,3 +95,8 @@ body {
 .button:hover {
     cursor: pointer;
 }
+
+.main-title {
+    margin-top: 48px;
+    text-align: center;
+}
