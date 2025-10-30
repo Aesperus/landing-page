@@ -96,7 +96,34 @@ body {
     cursor: pointer;
 }
 
+/* MAIN SECTION */
+/* Title */
 .main-title {
-    margin-top: 48px;
+    margin: 48px 0;
     text-align: center;
+    font-size: 36px;
+    color: #1f2937;
+    font-weight: 900;
+}
+
+/* IMAGE CARDS CONTAINER */
+.card-container {
+    display: flex;
+    justify-content: space-evenly;
+    margin-bottom: 48px;
+}
+
+/* IMAGE CARD */
+.card {
+    flex-basis: 300px;
+}
+/* Image */
+.card img {
+    border: 5px solid #3882f6;
+    border-radius: 10px;
+}
+/* Description */
+.card p {
+    text-align: center;
+    margin-top: 10px;
 }
