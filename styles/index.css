@@ -127,3 +127,27 @@ body {
     text-align: center;
     margin-top: 10px;
 }
+
+.quote-section {
+    background-color: #e5e7eb;
+    padding: 48px;
+}
+
+.quote-container {
+    width: 800px;
+    margin: 0 auto;
+}
+
+.quote {
+    font-size: 36px;
+    color: #1f2937;
+    font-weight: 300;
+    font-style: italic;
+}
+
+.author {
+    width: 200px;
+    text-align: right;
+    margin-left: auto;
+    line-height: 1.3em;
+}
