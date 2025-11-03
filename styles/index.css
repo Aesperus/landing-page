@@ -87,7 +87,7 @@ body {
 
 /* button */
 .button {
-    padding: 10px;
+    padding: 10px 20px;
     max-width: 150px;
     background-color: #3882f6;
     border-radius: 10px;
@@ -128,26 +128,54 @@ body {
     margin-top: 10px;
 }
 
+/* QUOTE SECTION */
+/* General */
 .quote-section {
     background-color: #e5e7eb;
     padding: 48px;
 }
-
+/* Container for the quote */
 .quote-container {
     width: 800px;
     margin: 0 auto;
 }
-
+/* Quote Text */
 .quote {
     font-size: 36px;
     color: #1f2937;
     font-weight: 300;
     font-style: italic;
 }
-
+/* Author Details */
 .author {
     width: 200px;
     text-align: right;
     margin-left: auto;
     line-height: 1.3em;
+}
+
+/* CONTACT SECTION */
+/* Container */
+.contact-container {
+    margin: 48px auto;
+    display: flex;
+    background-color: #3882f6;
+    width: 1000px;
+    height: 150px;
+    border-radius: 10px;
+    justify-content: space-around;
+    align-items: center;
+    color: #f9faf8;
+}
+
+/* The first line of text in the section is styled as a title without semantically being one */
+.contact-title {
+    font-size: 24px;
+    font-weight: 900;
+    margin-bottom: 5px;
+}
+/* Contact Button */
+.contact-container button {
+    color: #f9f9f9;
+    border: 2px solid #f9faf8;
 }
