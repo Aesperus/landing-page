@@ -10,6 +10,7 @@
 /* DOCUMENT FONT */
 body {
     font-family: Roboto, sans-serif;
+    margin: 0 auto;
 }
 
 /* SECONDARY TEXT STYLE */
@@ -39,8 +40,9 @@ body {
 /* general */
 .nav-container {
     display: flex;
-    justify-content: space-between;
+    justify-content: space-evenly;
     margin-bottom: 48px;
+    max-width: 90%;
 }
 /* navigation links list */
 .nav-container ul {
@@ -62,7 +64,8 @@ body {
 /* MAIN HEADER GENERAL */
 .main-header-container {
     display: flex;
-    justify-content: space-between;
+    justify-content: space-evenly;
+    max-width: 90%;
 }
 /* Unified flex basis for all items in the header container */
 .basis {
@@ -115,12 +118,13 @@ body {
 .card-container {
     display: flex;
     justify-content: space-evenly;
-    margin-bottom: 48px;
+    width: 80%;
+    margin: 0 auto 48px auto;
 }
 
 /* IMAGE CARD */
 .card {
-    flex-basis: 300px;
+    flex-basis: 200px;
 }
 /* Image */
 .card img {
@@ -161,14 +165,15 @@ body {
 
 /* CONTACT SECTION */
 /* Container */
+
 .contact-container {
     margin: 48px auto;
     display: flex;
     background-color: #3882f6;
-    max-width: 1000px;
+    max-width: 90%;
     height: 150px;
     border-radius: 10px;
-    justify-content: space-around;
+    justify-content: space-evenly;
     align-items: center;
     color: #f9faf8;
 }
